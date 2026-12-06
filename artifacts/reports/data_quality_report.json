@@ -1,0 +1,131 @@
+{
+  "audit": {
+    "n_rows": 10683,
+    "n_columns": 11,
+    "columns": {
+      "Airline": "str",
+      "Date_of_Journey": "str",
+      "Source": "str",
+      "Destination": "str",
+      "Route": "str",
+      "Dep_Time": "str",
+      "Arrival_Time": "str",
+      "Duration": "str",
+      "Total_Stops": "str",
+      "Additional_Info": "str",
+      "Price": "int64"
+    },
+    "missing_values": {
+      "Route": 1,
+      "Total_Stops": 1
+    },
+    "exact_duplicate_rows": 220,
+    "unique_counts": {
+      "Airline": 12,
+      "Date_of_Journey": 44,
+      "Source": 5,
+      "Destination": 6,
+      "Route": 128,
+      "Dep_Time": 222,
+      "Arrival_Time": 1343,
+      "Duration": 368,
+      "Total_Stops": 5,
+      "Additional_Info": 10,
+      "Price": 1870
+    },
+    "categorical_value_counts": {
+      "Airline": {
+        "Jet Airways": 3849,
+        "IndiGo": 2053,
+        "Air India": 1752,
+        "Multiple carriers": 1196,
+        "SpiceJet": 818,
+        "Vistara": 479,
+        "Air Asia": 319,
+        "GoAir": 194,
+        "Multiple carriers Premium economy": 13,
+        "Jet Airways Business": 6,
+        "Vistara Premium economy": 3,
+        "Trujet": 1
+      },
+      "Source": {
+        "Delhi": 4537,
+        "Kolkata": 2871,
+        "Banglore": 2197,
+        "Mumbai": 697,
+        "Chennai": 381
+      },
+      "Destination": {
+        "Cochin": 4537,
+        "Banglore": 2871,
+        "Delhi": 1265,
+        "New Delhi": 932,
+        "Hyderabad": 697,
+        "Kolkata": 381
+      },
+      "Total_Stops": {
+        "1 stop": 5625,
+        "non-stop": 3491,
+        "2 stops": 1520,
+        "3 stops": 45,
+        "nan": 1,
+        "4 stops": 1
+      },
+      "Additional_Info": {
+        "No info": 8345,
+        "In-flight meal not included": 1982,
+        "No check-in baggage included": 320,
+        "1 Long layover": 19,
+        "Change airports": 7,
+        "Business class": 4,
+        "No Info": 3,
+        "1 Short layover": 1,
+        "Red-eye flight": 1,
+        "2 Long layover": 1
+      }
+    },
+    "price": {
+      "min": 1759.0,
+      "median": 8372.0,
+      "mean": 9087.064120565385,
+      "max": 79512.0,
+      "std": 4611.3591668171175,
+      "skewness": 1.8125523782189141,
+      "non_positive_prices": 0,
+      "iqr_upper_fence": 23017.0,
+      "n_outliers_above_fence": 94
+    },
+    "journey_date_range": {
+      "min": "2019-03-01",
+      "max": "2019-06-27",
+      "n_distinct_dates": 40,
+      "months_covered": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "unparsable_values": {
+      "Date_of_Journey": 0,
+      "Duration": 0
+    },
+    "rows_with_inconsistent_duration": 3,
+    "rows_with_implausibly_short_duration": 1,
+    "notes": [
+      "Delhi and New Delhi appear as separate destinations with different price profiles; kept separate.",
+      "'No info' and 'No Info' are the same category spelled differently; merged during feature engineering.",
+      "Source->Destination pairs are almost one-to-one, so Route adds little beyond Source, Destination and stops.",
+      "Journey dates cover only March-June 2019: the model cannot learn seasonality outside this window."
+    ]
+  },
+  "cleaning": {
+    "rows_in": 10683,
+    "dropped_missing_or_non_positive_price": 0,
+    "dropped_exact_duplicates": 220,
+    "dropped_inconsistent_duration": 3,
+    "dropped_implausibly_short_duration": 1,
+    "rows_with_missing_total_stops_kept": 1,
+    "rows_out": 10459
+  }
+}
