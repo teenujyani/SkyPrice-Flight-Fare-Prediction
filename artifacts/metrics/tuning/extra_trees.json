@@ -1,0 +1,27 @@
+{
+  "model": "Extra Trees",
+  "log_target": true,
+  "best_params": {
+    "n_estimators": 200,
+    "min_samples_split": 5,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "max_depth": 20
+  },
+  "search_cv_mae_3fold": 681.937589184968,
+  "search_time_s": 25.64199783600634,
+  "n_configurations_tried": 12,
+  "tuned_cv": {
+    "cv_mae": 656.2296679502639,
+    "cv_mae_std": 42.94096627313441,
+    "cv_rmse": 1512.7893829672134,
+    "cv_r2": 0.8943641795919547,
+    "train_mae": 254.28141940413633,
+    "train_r2": 0.9764707948961465,
+    "fit_time_s": 0.755288553237915,
+    "predict_time_s": 0.15122313499450685
+  },
+  "untuned_cv_mae": 650.0257464017169,
+  "untuned_cv_r2": 0.8921757924965747,
+  "improvement_pct": -0.9544116649054935
+}

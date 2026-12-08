@@ -1,0 +1,4 @@
+model,target,untuned_cv_mae,tuned_cv_mae,improvement_pct,tuned_cv_rmse,tuned_cv_r2,best_params
+Extra Trees,log1p(price),650.0257464017169,656.2296679502639,-0.9544116649054935,1512.7893829672134,0.8943641795919547,"{""n_estimators"": 200, ""min_samples_split"": 5, ""min_samples_leaf"": 1, ""max_features"": 1.0, ""max_depth"": 20}"
+HistGradientBoosting,log1p(price),890.5148288428402,704.9319116985669,20.839958093165606,1523.2611593527413,0.8931113769488602,"{""l2_regularization"": 0.0012366582530130832, ""learning_rate"": 0.10043750482666536, ""max_depth"": 8, ""max_iter"": 300, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 10}"
+Random Forest,log1p(price),685.7806417066065,698.8130609649713,-1.9003772439439035,1641.9273385906497,0.8751467081876465,"{""n_estimators"": 200, ""min_samples_split"": 5, ""min_samples_leaf"": 1, ""max_features"": 1.0, ""max_depth"": 20}"

@@ -1,0 +1,28 @@
+{
+  "model": "HistGradientBoosting",
+  "log_target": true,
+  "best_params": {
+    "l2_regularization": 0.0012366582530130832,
+    "learning_rate": 0.10043750482666536,
+    "max_depth": 8,
+    "max_iter": 300,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 10
+  },
+  "search_cv_mae_3fold": 739.5947389622719,
+  "search_time_s": 31.44124721999833,
+  "n_configurations_tried": 12,
+  "tuned_cv": {
+    "cv_mae": 704.9319116985669,
+    "cv_mae_std": 34.82211106932261,
+    "cv_rmse": 1523.2611593527413,
+    "cv_r2": 0.8931113769488602,
+    "train_mae": 371.3234675224911,
+    "train_r2": 0.9764416581852782,
+    "fit_time_s": 1.4229464054107666,
+    "predict_time_s": 0.06359267234802246
+  },
+  "untuned_cv_mae": 890.5148288428402,
+  "untuned_cv_r2": 0.8582719723308132,
+  "improvement_pct": 20.839958093165606
+}

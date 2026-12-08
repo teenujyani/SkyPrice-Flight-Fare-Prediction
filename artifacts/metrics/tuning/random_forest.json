@@ -1,0 +1,27 @@
+{
+  "model": "Random Forest",
+  "log_target": true,
+  "best_params": {
+    "n_estimators": 200,
+    "min_samples_split": 5,
+    "min_samples_leaf": 1,
+    "max_features": 1.0,
+    "max_depth": 20
+  },
+  "search_cv_mae_3fold": 730.7917404117376,
+  "search_time_s": 32.84813044600014,
+  "n_configurations_tried": 12,
+  "tuned_cv": {
+    "cv_mae": 698.8130609649713,
+    "cv_mae_std": 34.993827007247944,
+    "cv_rmse": 1641.9273385906497,
+    "cv_r2": 0.8751467081876465,
+    "train_mae": 369.63271121340676,
+    "train_r2": 0.955989669886786,
+    "fit_time_s": 0.8429340839385986,
+    "predict_time_s": 0.12506489753723143
+  },
+  "untuned_cv_mae": 685.7806417066065,
+  "untuned_cv_r2": 0.8774254493318168,
+  "improvement_pct": -1.9003772439439035
+}
