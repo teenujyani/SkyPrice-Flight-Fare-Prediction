@@ -1,0 +1,23 @@
+{
+  "model": "Extra Trees (default, log-target)",
+  "n_train": 8367,
+  "n_test": 2092,
+  "train": {
+    "MAE": 38.90648375263856,
+    "RMSE": 290.91864457020023,
+    "R2": 0.996140638739606,
+    "MAPE_%": 0.4332604271308996,
+    "MedianAE": 1.9099388737231493e-10
+  },
+  "test": {
+    "MAE": 617.8591899726266,
+    "RMSE": 1391.8414748397506,
+    "R2": 0.8988644506338247,
+    "MAPE_%": 6.896392305316924,
+    "MedianAE": 206.28238276391403
+  },
+  "test_price_mean": 8994.933556405354,
+  "share_of_test_predictions_within_10pct": 0.7896749521988528,
+  "share_of_test_predictions_within_20pct": 0.9067877629063098,
+  "share_of_test_predictions_within_1500_inr": 0.8972275334608031
+}
