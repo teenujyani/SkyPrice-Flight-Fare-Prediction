@@ -2,9 +2,9 @@
 
 An end-to-end machine learning project that estimates Indian domestic flight fares (INR) using historical flight data.
 
-SkyPrice covers the complete machine learning workflow:
+SkyPrice implements a complete machine learning workflow:
 
-**Data auditing → Exploratory Data Analysis → Feature Engineering → Model Comparison → Hyperparameter Tuning → Evaluation → Explainability → Interactive Streamlit Application**
+**Data Auditing → Exploratory Data Analysis → Feature Engineering → Model Comparison → Hyperparameter Tuning → Evaluation → Explainability → Interactive Streamlit Application**
 
 > **Honest scope:** SkyPrice is trained on historical flight fares from March–June 2019. It does not access live airline pricing and cannot predict today's or future ticket prices. Its output is a pattern-based estimate derived from historical data.
 
@@ -12,17 +12,17 @@ SkyPrice covers the complete machine learning workflow:
 
 ## 1. Problem Statement
 
-Given information available to a traveller about a flight, such as airline, cabin class, source, destination, journey date, departure time, arrival time, duration, and number of stops, estimate its ticket price.
+Given information available to a traveller about a flight, such as airline, cabin class, source, destination, journey date, departure time, arrival time, duration and number of stops, estimate its ticket price.
 
 This is a supervised **regression problem** because the target variable, flight price, is continuous and right-skewed.
 
-The objective is to build a reliable, reproducible prediction pipeline and understand which flight characteristics influence historical fares.
+The objective is to build a reproducible prediction pipeline, compare different regression algorithms and understand which flight characteristics influence historical fares.
 
 ---
 
 ## 2. Dataset
 
-**Source:** [Flight Fare Prediction — Kaggle (nikhilmittal)](https://www.kaggle.com/datasets/nikhilmittal/flight-fare-prediction-mh)
+**Source:** [Flight Fare Prediction — Kaggle](https://www.kaggle.com/datasets/nikhilmittal/flight-fare-prediction-mh)
 
 The primary training file is `Data_Train.xlsx`.
 
@@ -49,22 +49,24 @@ The primary training file is `Data_Train.xlsx`.
 - Additional_Info
 - Price
 
-The dataset is not included in this repository. Users must download it from Kaggle and place it in `data/raw/`.
+The dataset is not included in this repository. Download it from Kaggle and place it in `data/raw/`.
 
-**Important distinction:** Kaggle's `Test_set.xlsx` does not contain the target column `Price`. It is not used for supervised training or evaluation. The performance metrics reported in this README come from a separate 20% held-out split created from `Data_Train.xlsx`.
+**Important:** Kaggle's `Test_set.xlsx` does not contain the target column `Price`. It is used only for inference, not supervised training or evaluation.
+
+The performance metrics in this README come from a separate 20% held-out split created from `Data_Train.xlsx`.
 
 ### Data Quality Findings
 
 The data audit identified the following issues:
 
-- **220 exact duplicate rows:** Removed before splitting to reduce the risk of identical records appearing in both development and held-out datasets.
+- **220 exact duplicate rows:** Removed to reduce the risk of identical records appearing in both development and held-out datasets.
 - **4 inconsistent records:** Three records with duration inconsistencies and one record with an implausible five-minute duration for a two-stop flight were removed.
 - **Missing values:** One record with missing `Total_Stops` and `Route` was retained. Missing values are handled inside the preprocessing pipeline.
 - **Inconsistent categories:** Variations such as `No info` and `No Info` were normalized.
 - **Cabin information:** Cabin class embedded in airline labels was extracted during feature engineering.
 - **Destination labels:** `Delhi` and `New Delhi` were retained as separate categories because their fare distributions differ.
 
-After the documented cleaning steps, the dataset contains **10,459 rows**.
+After cleaning, the dataset contains **10,459 rows**.
 
 A generated data-quality report is available at:
 
@@ -92,7 +94,7 @@ The journey dates cover only 40 distinct dates between 1 March and 27 June 2019.
 | Streamlit | Interactive web application |
 | Pytest | Automated testing |
 
-The project is designed to run on a regular CPU-based laptop. No GPU is required.
+The project runs on a regular CPU-based laptop. No GPU is required.
 
 ---
 
@@ -102,21 +104,21 @@ The project is designed to run on a regular CPU-based laptop. No GPU is required
 SkyPrice-Flight-Fare-Prediction/
 │
 ├── data/
-│   ├── raw/                  # Original Kaggle dataset (not committed)
-│   └── processed/            # Cleaned dataset (not committed)
+│   ├── raw/                   # Original Kaggle dataset (not committed)
+│   └── processed/             # Cleaned dataset (not committed)
 │
 ├── src/
 │   ├── __init__.py
-│   ├── config.py             # Configuration, paths and constants
-│   ├── data_loader.py        # Loading, auditing and cleaning
-│   ├── feature_engineering.py# Custom feature transformer
-│   ├── preprocessing.py     # Preprocessing pipelines
-│   ├── models.py             # Candidate models and search spaces
-│   ├── train.py              # Model comparison and training
-│   ├── evaluate.py           # Metrics and error analysis
-│   ├── explain.py            # Permutation importance
-│   ├── eda.py                # Exploratory data analysis
-│   └── predict.py            # Inference API and CLI
+│   ├── config.py              # Configuration and paths
+│   ├── data_loader.py         # Loading, auditing and cleaning
+│   ├── feature_engineering.py # Custom feature transformer
+│   ├── preprocessing.py       # Preprocessing pipelines
+│   ├── models.py              # Candidate models and search spaces
+│   ├── train.py               # Model comparison and training
+│   ├── evaluate.py            # Evaluation and error analysis
+│   ├── explain.py             # Permutation importance
+│   ├── eda.py                 # Exploratory data analysis
+│   └── predict.py             # Inference API and CLI
 │
 ├── models/
 │   ├── best_model.joblib
@@ -150,8 +152,6 @@ SkyPrice-Flight-Fare-Prediction/
 
 ## 5. Machine Learning Workflow
 
-The project follows a structured model development and validation process.
-
 ### Step 1: Data Cleaning and Splitting
 
 - Remove duplicate and documented inconsistent records.
@@ -179,7 +179,7 @@ The three most promising ensemble models were tuned using `RandomizedSearchCV`.
 
 The model with the lowest cross-validated MAE was selected.
 
-The held-out test set was reserved for final performance evaluation, rather than used for hyperparameter selection.
+The held-out test set was reserved for final performance evaluation rather than hyperparameter selection.
 
 ### Step 5: Evaluation and Robustness
 
@@ -231,7 +231,7 @@ The following feature accounts for midnight crossings:
 
 `Arrival_Day_Offset = (departure_minutes + duration_minutes) // 1440`
 
-It is derived from user-provided departure time and duration.
+It is derived from departure time and duration.
 
 ### Why Route Was Dropped
 
@@ -299,8 +299,6 @@ The default Extra Trees model with the log-transformed target retained the best 
 
 The search was intentionally small because of CPU and execution-time limitations.
 
-**Validation note:** Hyperparameter comparisons use development-set cross-validation. The held-out test set is reserved for the final selected model's evaluation.
-
 ---
 
 ## 8. Final Model Performance
@@ -338,7 +336,7 @@ R² measures the proportion of variance explained by the model; it is not a pred
 | Evaluation | CV MAE (₹) | CV R² |
 |---|---:|---:|
 | Random-row CV | 650 | 0.892 |
-| Grouped CV | 678 | 0.880 |
+| Grouped CV | 676 | 0.880 |
 | Without Route | 650 | 0.892 |
 | With Route | 579 | 0.903 |
 
@@ -357,26 +355,24 @@ The largest prediction errors tend to occur for:
 - Multiple-carrier itineraries.
 - Categories with limited historical observations.
 
-These findings are documented in the generated error-analysis reports.
-
 ---
 
 ## 9. Explainability
 
 The project uses permutation importance to investigate how individual input features influence model performance.
 
-The following values represent the increase in test MAE after permuting each input group.
+The following values represent the increase in MAE after permuting each input group.
 
 | Input Feature | Increase in MAE (₹) |
 |---|---:|
-| Airline and Cabin | 2140 |
-| Number of Stops | 1281 |
+| Airline and Cabin | 2142 |
+| Number of Stops | 1304 |
 | Journey Date | 991 |
-| Source and Destination | 864 |
-| Additional Information | 644 |
-| Duration | 477 |
-| Departure Time | 301 |
-| Arrival Time | 256 |
+| Source and Destination | 868 |
+| Additional Information | 641 |
+| Duration | 471 |
+| Departure Time | 305 |
+| Arrival Time | 247 |
 
 A larger increase indicates that disrupting the feature group has a greater effect on prediction performance.
 
@@ -398,7 +394,7 @@ Allows users to enter flight information and receive a historical fare estimate.
 
 ### Model Insights
 
-Displays model performance metrics, evaluation results and generated diagnostic visualizations.
+Displays model performance metrics, evaluation results and diagnostic visualizations.
 
 ### Dataset Insights
 
@@ -408,7 +404,7 @@ Provides exploratory data analysis plots and data-quality findings.
 
 Explains the project, methodology, intended use and limitations.
 
-### Application Design
+### Application Features
 
 - Input validation before prediction.
 - Airline and cabin combinations restricted to supported values.
@@ -424,7 +420,7 @@ Explains the project, methodology, intended use and limitations.
 
 ### Prerequisites
 
-- Python 3.10 or compatible version supported by the pinned dependencies.
+- Python 3
 - pip
 - Git
 
@@ -484,8 +480,6 @@ python -m src.eda
 python -m src.train
 ```
 
-The training workflow performs model comparison, hyperparameter tuning and final model selection.
-
 Optional staged execution:
 
 ```bash
@@ -536,19 +530,7 @@ For reproducibility, use the specified dependency versions. If the Scikit-learn 
 
 ---
 
-## 12. Deployment
-
-The application is built with Streamlit and is suitable for containerized cloud deployment.
-
-A planned deployment option is:
-
-**Docker + Microsoft Azure Container Apps**
-
-Deployment instructions and the live application URL will be added after deployment and verification.
-
----
-
-## 13. Limitations and Future Improvements
+## 12. Limitations and Future Improvements
 
 ### Current Limitations
 
@@ -569,34 +551,11 @@ Deployment instructions and the live application URL will be added after deploym
 - Experiment with Optuna for hyperparameter optimization.
 - Investigate SHAP for explainability.
 - Explore route-aware prediction inputs.
-- Deploy the application using Azure Container Apps.
-- Add more robust automated tests and continuous integration.
+- Expand automated testing and continuous integration.
 
 ---
 
-## 14. Screenshots
-
-Screenshots of the application can be added here after local verification.
-
-Suggested structure:
-
-```text
-docs/
-└── screenshots/
-    ├── predict.png
-    ├── model_insights.png
-    └── dataset_insights.png
-```
-
-Example:
-
-```markdown
-![SkyPrice Prediction Page](docs/screenshots/predict.png)
-```
-
----
-
-## 15. Acknowledgements
+## 13. Acknowledgements
 
 - Dataset: Nikhil Mittal's Flight Fare Prediction dataset on Kaggle.
 - Built using Python and the Scikit-learn ecosystem.
