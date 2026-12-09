@@ -1,0 +1,15 @@
+# Core ML / data
+numpy==2.5.4
+pandas==3.0.6
+scipy>=1.11
+scikit-learn==1.9.1
+joblib==1.6.0
+openpyxl==3.1.5
+
+# Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Application and testing
+streamlit>=1.40
+pytest>=8.0
