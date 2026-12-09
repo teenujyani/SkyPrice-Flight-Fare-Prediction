@@ -1,0 +1,301 @@
+Airline,Date_of_Journey,Source,Destination,Dep_Time,Arrival_Time,Duration,Total_Stops,Additional_Info,Route
+Air India,21/03/2019,Delhi,Cochin,17:45,23:00,5h 15m,1 stop,No info,DEL → BLR → COK
+Vistara,24/05/2019,Kolkata,Banglore,20:20,23:25 25 May,27h 5m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,01/03/2019,Banglore,New Delhi,14:05,09:30 02 Mar,19h 25m,1 stop,No info,BLR → BOM → DEL
+Jet Airways,24/03/2019,Kolkata,Banglore,19:45,19:40 25 Mar,23h 55m,1 stop,No info,CCU → BOM → BLR
+IndiGo,27/05/2019,Chennai,Kolkata,22:05,00:25 28 May,2h 20m,non-stop,No info,MAA → CCU
+Air India,12/05/2019,Mumbai,Hyderabad,15:00,16:25,1h 25m,non-stop,No info,BOM → HYD
+Jet Airways,27/05/2019,Delhi,Cochin,16:00,19:00 28 May,27h,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,6/06/2019,Kolkata,Banglore,14:05,20:45,6h 40m,1 stop,No info,CCU → BOM → BLR
+IndiGo,21/05/2019,Kolkata,Banglore,19:20,23:45,4h 25m,1 stop,No info,CCU → HYD → BLR
+Vistara,24/05/2019,Chennai,Kolkata,07:05,09:20,2h 15m,non-stop,No info,MAA → CCU
+SpiceJet,27/06/2019,Kolkata,Banglore,06:55,09:30,2h 35m,non-stop,No check-in baggage included,CCU → BLR
+Jet Airways,9/05/2019,Kolkata,Banglore,14:05,22:35,8h 30m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Jet Airways,9/05/2019,Kolkata,Banglore,06:30,12:00,5h 30m,1 stop,No info,CCU → BOM → BLR
+SpiceJet,24/06/2019,Kolkata,Banglore,22:20,00:40 25 Jun,2h 20m,non-stop,No check-in baggage included,CCU → BLR
+Air India,9/06/2019,Delhi,Cochin,18:05,21:10,3h 5m,non-stop,No info,DEL → COK
+IndiGo,12/06/2019,Delhi,Cochin,10:35,01:30 13 Jun,14h 55m,1 stop,No info,DEL → BOM → COK
+Jet Airways,15/05/2019,Kolkata,Banglore,09:35,22:05,12h 30m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,1/06/2019,Delhi,Cochin,18:25,04:25 02 Jun,10h,2 stops,No info,DEL → BDQ → BOM → COK
+Multiple carriers,6/06/2019,Delhi,Cochin,04:55,19:00,14h 5m,1 stop,No info,DEL → BOM → COK
+SpiceJet,9/06/2019,Delhi,Cochin,06:05,11:20,5h 15m,1 stop,No info,DEL → MAA → COK
+SpiceJet,24/06/2019,Kolkata,Banglore,17:10,19:40,2h 30m,non-stop,No info,CCU → BLR
+Air India,9/03/2019,Delhi,Cochin,07:05,19:15 10 Mar,36h 10m,2 stops,No info,DEL → HYD → BOM → COK
+Air India,6/06/2019,Kolkata,Banglore,08:20,07:55 07 Jun,23h 35m,2 stops,No info,CCU → JAI → BOM → BLR
+Air India,15/05/2019,Kolkata,Banglore,09:50,23:15,13h 25m,2 stops,No info,CCU → GAU → DEL → BLR
+Jet Airways,6/06/2019,Delhi,Cochin,07:05,19:00,11h 55m,1 stop,In-flight meal not included,DEL → BOM → COK
+SpiceJet,1/05/2019,Chennai,Kolkata,17:45,20:05,2h 20m,non-stop,No check-in baggage included,MAA → CCU
+Jet Airways,12/03/2019,Banglore,New Delhi,21:25,12:25 13 Mar,15h,1 stop,No info,BLR → BOM → DEL
+Jet Airways,24/03/2019,Kolkata,Banglore,19:45,16:20 25 Mar,20h 35m,1 stop,No info,CCU → BOM → BLR
+IndiGo,9/06/2019,Kolkata,Banglore,09:35,12:20,2h 45m,non-stop,No info,CCU → BLR
+Air Asia,9/05/2019,Delhi,Cochin,16:45,22:25,5h 40m,1 stop,No info,DEL → BLR → COK
+Multiple carriers,3/03/2019,Delhi,Cochin,10:00,01:35 04 Mar,15h 35m,1 stop,No info,DEL → BOM → COK
+Air India,15/05/2019,Kolkata,Banglore,16:45,21:05 16 May,28h 20m,1 stop,No info,CCU → GAU → BLR
+IndiGo,24/03/2019,Banglore,New Delhi,10:10,13:00,2h 50m,non-stop,No info,BLR → DEL
+Air India,6/06/2019,Delhi,Cochin,13:00,19:15,6h 15m,1 stop,No info,DEL → BOM → COK
+Multiple carriers,15/06/2019,Delhi,Cochin,08:30,19:00,10h 30m,1 stop,No info,DEL → BOM → COK
+Multiple carriers,27/06/2019,Delhi,Cochin,08:45,21:00,12h 15m,1 stop,No info,DEL → BOM → COK
+SpiceJet,12/06/2019,Kolkata,Banglore,22:20,00:40 13 Jun,2h 20m,non-stop,No info,CCU → BLR
+GoAir,1/06/2019,Delhi,Cochin,14:25,19:35,5h 10m,1 stop,No info,DEL → BOM → COK
+Multiple carriers,6/06/2019,Delhi,Cochin,17:30,01:30 07 Jun,8h,1 stop,No info,DEL → BOM → COK
+Multiple carriers,3/06/2019,Delhi,Cochin,16:00,01:30 04 Jun,9h 30m,1 stop,No info,DEL → BOM → COK
+IndiGo,24/03/2019,Banglore,New Delhi,22:20,01:10 25 Mar,2h 50m,non-stop,No info,BLR → DEL
+IndiGo,1/03/2019,Chennai,Kolkata,07:55,10:15,2h 20m,non-stop,No info,MAA → CCU
+Air India,12/05/2019,Kolkata,Banglore,20:45,23:20,2h 35m,non-stop,No info,CCU → BLR
+IndiGo,1/06/2019,Delhi,Cochin,18:35,01:30 02 Jun,6h 55m,1 stop,No info,DEL → BOM → COK
+Vistara,09/03/2019,Banglore,New Delhi,16:00,18:35,2h 35m,non-stop,No info,BLR → DEL
+Multiple carriers,3/06/2019,Delhi,Cochin,11:30,21:00,9h 30m,1 stop,No info,DEL → BOM → COK
+Air India,21/05/2019,Kolkata,Banglore,12:00,21:50,9h 50m,2 stops,No info,CCU → BBI → BOM → BLR
+IndiGo,3/04/2019,Delhi,Cochin,20:25,01:30 04 Apr,5h 5m,1 stop,No info,DEL → BOM → COK
+SpiceJet,21/06/2019,Chennai,Kolkata,08:20,10:35,2h 15m,non-stop,No check-in baggage included,MAA → CCU
+GoAir,24/04/2019,Banglore,Delhi,20:55,23:40,2h 45m,non-stop,No info,BLR → DEL
+IndiGo,18/03/2019,Kolkata,Banglore,09:35,12:20,2h 45m,non-stop,No info,CCU → BLR
+Jet Airways,24/06/2019,Delhi,Cochin,23:05,12:35 25 Jun,13h 30m,2 stops,No info,DEL → AMD → BOM → COK
+Jet Airways,6/06/2019,Kolkata,Banglore,09:35,19:10,9h 35m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,24/03/2019,Kolkata,Banglore,08:25,22:35,14h 10m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Jet Airways,24/06/2019,Banglore,Delhi,17:45,20:45,3h,non-stop,No info,BLR → DEL
+Multiple carriers,27/06/2019,Delhi,Cochin,10:00,19:00,9h,1 stop,No info,DEL → BOM → COK
+Jet Airways,6/06/2019,Banglore,Delhi,19:50,22:50,3h,non-stop,In-flight meal not included,BLR → DEL
+Air Asia,3/06/2019,Delhi,Cochin,07:55,22:25,14h 30m,1 stop,No info,DEL → BLR → COK
+Vistara,9/05/2019,Kolkata,Banglore,17:00,23:25,6h 25m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,9/06/2019,Delhi,Cochin,09:00,19:00,10h,1 stop,In-flight meal not included,DEL → BOM → COK
+GoAir,27/03/2019,Delhi,Cochin,07:00,12:50,5h 50m,1 stop,No info,DEL → BOM → COK
+Air India,27/06/2019,Delhi,Cochin,16:40,19:15 28 Jun,26h 35m,2 stops,No info,DEL → AMD → BOM → COK
+Jet Airways,21/05/2019,Kolkata,Banglore,14:05,22:35,8h 30m,1 stop,No info,CCU → BOM → BLR
+IndiGo,01/03/2019,Banglore,New Delhi,05:15,10:00,4h 45m,1 stop,No Info,BLR → HYD → DEL
+IndiGo,1/05/2019,Banglore,Delhi,16:55,19:55,3h,non-stop,No info,BLR → DEL
+Multiple carriers,15/06/2019,Delhi,Cochin,16:00,01:30 16 Jun,9h 30m,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,9/06/2019,Kolkata,Banglore,20:00,16:20 10 Jun,20h 20m,1 stop,No info,CCU → BOM → BLR
+SpiceJet,09/03/2019,Banglore,New Delhi,10:20,18:15,7h 55m,1 stop,No info,BLR → PNQ → DEL
+Air India,9/05/2019,Delhi,Cochin,20:15,19:15 10 May,23h,2 stops,No info,DEL → CCU → BOM → COK
+Air India,21/03/2019,Banglore,New Delhi,10:30,22:55,12h 25m,1 stop,No info,BLR → VGA → DEL
+Jet Airways,1/04/2019,Kolkata,Banglore,09:35,10:55 02 Apr,25h 20m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,9/06/2019,Banglore,Delhi,18:55,22:00,3h 5m,non-stop,In-flight meal not included,BLR → DEL
+Multiple carriers,27/05/2019,Delhi,Cochin,11:25,19:15,7h 50m,1 stop,No info,DEL → BOM → COK
+Jet Airways,9/06/2019,Mumbai,Hyderabad,02:55,04:20,1h 25m,non-stop,No info,BOM → HYD
+Jet Airways,06/03/2019,Banglore,New Delhi,16:55,09:30 07 Mar,16h 35m,1 stop,No info,BLR → BOM → DEL
+Multiple carriers,27/03/2019,Delhi,Cochin,07:30,21:00,13h 30m,1 stop,No info,DEL → BOM → COK
+SpiceJet,24/03/2019,Chennai,Kolkata,09:30,12:05,2h 35m,non-stop,No info,MAA → CCU
+Jet Airways,15/06/2019,Delhi,Cochin,07:05,04:25 16 Jun,21h 20m,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,9/03/2019,Delhi,Cochin,19:45,18:50 10 Mar,23h 5m,1 stop,In-flight meal not included,DEL → BOM → COK
+Air India,21/03/2019,Delhi,Cochin,19:45,19:15 22 Mar,23h 30m,2 stops,No info,DEL → AMD → BOM → COK
+Multiple carriers,21/05/2019,Delhi,Cochin,08:00,21:00,13h,1 stop,No info,DEL → BOM → COK
+Air India,6/03/2019,Delhi,Cochin,14:10,17:10,3h,non-stop,No info,DEL → COK
+Multiple carriers,12/06/2019,Delhi,Cochin,08:00,19:00,11h,1 stop,No info,DEL → BOM → COK
+Air India,21/05/2019,Kolkata,Banglore,10:00,23:15,13h 15m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,18/05/2019,Delhi,Cochin,23:05,19:00 19 May,19h 55m,2 stops,No info,DEL → AMD → BOM → COK
+Air India,27/03/2019,Delhi,Cochin,05:15,06:50 28 Mar,25h 35m,1 stop,No info,DEL → TRV → COK
+Jet Airways,15/05/2019,Kolkata,Banglore,20:25,19:10 16 May,22h 45m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,6/03/2019,Delhi,Cochin,07:05,18:50,11h 45m,1 stop,No info,DEL → BOM → COK
+Jet Airways,9/06/2019,Delhi,Cochin,05:30,04:25 10 Jun,22h 55m,2 stops,No info,DEL → JAI → BOM → COK
+Air India,9/05/2019,Delhi,Cochin,17:15,07:40 10 May,14h 25m,2 stops,No info,DEL → HYD → BOM → COK
+Jet Airways,01/03/2019,Banglore,New Delhi,08:00,18:25,10h 25m,1 stop,No info,BLR → BOM → DEL
+Air India,6/03/2019,Delhi,Cochin,06:05,09:25 07 Mar,27h 20m,1 stop,No info,DEL → MAA → COK
+Air India,9/06/2019,Kolkata,Banglore,09:25,13:45 10 Jun,28h 20m,2 stops,No info,CCU → BOM → COK → BLR
+Vistara,27/05/2019,Banglore,Delhi,07:00,09:40,2h 40m,non-stop,No info,BLR → DEL
+Jet Airways,21/03/2019,Delhi,Cochin,07:05,04:25 22 Mar,21h 20m,1 stop,No info,DEL → BOM → COK
+Multiple carriers,9/05/2019,Delhi,Cochin,11:30,19:15,7h 45m,1 stop,No info,DEL → BOM → COK
+Jet Airways,18/05/2019,Delhi,Cochin,09:40,04:25 19 May,18h 45m,2 stops,No info,DEL → JAI → BOM → COK
+Vistara,21/04/2019,Banglore,Delhi,09:45,12:35,2h 50m,non-stop,No info,BLR → DEL
+Air India,27/05/2019,Kolkata,Banglore,14:15,16:45,2h 30m,non-stop,No info,CCU → BLR
+Air India,9/06/2019,Mumbai,Hyderabad,15:00,16:25,1h 25m,non-stop,No info,BOM → HYD
+Jet Airways,15/05/2019,Kolkata,Banglore,18:55,10:05 16 May,15h 10m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Vistara,6/03/2019,Mumbai,Hyderabad,07:30,19:55,12h 25m,1 stop,No info,BOM → DEL → HYD
+Air India,21/03/2019,Delhi,Cochin,17:15,07:40 22 Mar,14h 25m,2 stops,No info,DEL → HYD → BOM → COK
+Jet Airways,18/03/2019,Banglore,New Delhi,11:40,18:25,6h 45m,1 stop,No info,BLR → BOM → DEL
+Multiple carriers,6/03/2019,Delhi,Cochin,06:40,19:15,12h 35m,1 stop,No info,DEL → BOM → COK
+IndiGo,21/04/2019,Kolkata,Banglore,04:40,07:15,2h 35m,non-stop,No info,CCU → BLR
+Jet Airways,1/04/2019,Kolkata,Banglore,06:30,18:15,11h 45m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Jet Airways,1/04/2019,Mumbai,Hyderabad,10:20,11:50,1h 30m,non-stop,In-flight meal not included,BOM → HYD
+Jet Airways,12/05/2019,Kolkata,Banglore,20:25,10:55 13 May,14h 30m,1 stop,No info,CCU → DEL → BLR
+Air India,24/05/2019,Kolkata,Banglore,12:00,07:55 25 May,19h 55m,2 stops,No info,CCU → BBI → BOM → BLR
+Jet Airways,12/05/2019,Kolkata,Banglore,17:00,22:05 13 May,29h 5m,1 stop,No info,CCU → DEL → BLR
+Multiple carriers,27/05/2019,Delhi,Cochin,11:30,19:15,7h 45m,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,21/05/2019,Kolkata,Banglore,14:05,23:35,9h 30m,1 stop,No info,CCU → BOM → BLR
+IndiGo,12/06/2019,Banglore,Delhi,06:05,08:50,2h 45m,non-stop,No info,BLR → DEL
+Air India,1/06/2019,Banglore,Delhi,17:00,19:45,2h 45m,non-stop,No info,BLR → DEL
+SpiceJet,15/05/2019,Delhi,Cochin,15:45,22:05,6h 20m,1 stop,No info,DEL → MAA → COK
+Jet Airways,27/06/2019,Delhi,Cochin,15:00,12:35 28 Jun,21h 35m,1 stop,In-flight meal not included,DEL → BOM → COK
+Air India,12/03/2019,Mumbai,Hyderabad,19:40,09:10 13 Mar,13h 30m,2 stops,No info,BOM → BHO → DEL → HYD
+Jet Airways,24/05/2019,Banglore,Delhi,17:45,20:45,3h,non-stop,In-flight meal not included,BLR → DEL
+GoAir,27/06/2019,Delhi,Cochin,07:25,13:35,6h 10m,1 stop,No info,DEL → AMD → COK
+IndiGo,21/03/2019,Delhi,Cochin,11:30,21:00,9h 30m,1 stop,No info,DEL → BOM → COK
+Multiple carriers,6/03/2019,Delhi,Cochin,13:00,21:00,8h,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,9/05/2019,Delhi,Cochin,19:45,04:25 10 May,8h 40m,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,21/05/2019,Delhi,Cochin,20:55,04:25 22 May,7h 30m,1 stop,No info,DEL → BOM → COK
+Air India,9/05/2019,Kolkata,Banglore,16:50,13:45 10 May,20h 55m,2 stops,No info,CCU → BOM → COK → BLR
+SpiceJet,27/03/2019,Chennai,Kolkata,17:45,20:05,2h 20m,non-stop,No info,MAA → CCU
+IndiGo,9/04/2019,Banglore,Delhi,07:10,10:05,2h 55m,non-stop,No info,BLR → DEL
+Jet Airways,27/05/2019,Delhi,Cochin,22:50,19:00 28 May,20h 10m,1 stop,No info,DEL → BOM → COK
+Jet Airways,27/06/2019,Delhi,Cochin,23:05,19:00 28 Jun,19h 55m,2 stops,In-flight meal not included,DEL → AMD → BOM → COK
+Jet Airways,21/05/2019,Kolkata,Banglore,14:05,04:40 22 May,14h 35m,1 stop,No info,CCU → BOM → BLR
+IndiGo,27/03/2019,Delhi,Cochin,04:55,12:00,7h 5m,1 stop,No info,DEL → HYD → COK
+Air India,9/06/2019,Delhi,Cochin,14:25,19:15 10 Jun,28h 50m,2 stops,No info,DEL → CCU → BOM → COK
+Vistara,12/06/2019,Kolkata,Banglore,07:10,22:40,15h 30m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,15/04/2019,Banglore,Delhi,11:10,14:05,2h 55m,non-stop,In-flight meal not included,BLR → DEL
+Jet Airways,15/06/2019,Delhi,Cochin,14:35,12:35 16 Jun,22h,2 stops,No info,DEL → NAG → BOM → COK
+Multiple carriers,27/03/2019,Delhi,Cochin,10:20,01:35 28 Mar,15h 15m,1 stop,No info,DEL → BOM → COK
+Jet Airways,9/06/2019,Kolkata,Banglore,08:25,19:50,11h 25m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Jet Airways,27/06/2019,Banglore,Delhi,15:15,18:10,2h 55m,non-stop,No info,BLR → DEL
+IndiGo,6/06/2019,Banglore,Delhi,18:25,21:20,2h 55m,non-stop,No info,BLR → DEL
+Multiple carriers,27/05/2019,Delhi,Cochin,07:05,21:00,13h 55m,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,24/05/2019,Banglore,Delhi,07:10,10:10,3h,non-stop,No info,BLR → DEL
+IndiGo,24/03/2019,Banglore,New Delhi,23:30,02:20 25 Mar,2h 50m,non-stop,No info,BLR → DEL
+Vistara,18/05/2019,Kolkata,Banglore,07:10,20:20,13h 10m,1 stop,No info,CCU → DEL → BLR
+Multiple carriers,21/03/2019,Delhi,Cochin,08:00,19:15,11h 15m,1 stop,No info,DEL → BOM → COK
+Jet Airways,18/03/2019,Banglore,New Delhi,07:00,12:25,5h 25m,1 stop,No info,BLR → BOM → DEL
+IndiGo,9/04/2019,Kolkata,Banglore,19:35,00:10 10 Apr,4h 35m,1 stop,No info,CCU → MAA → BLR
+Jet Airways,1/05/2019,Kolkata,Banglore,21:10,08:15 02 May,11h 5m,1 stop,In-flight meal not included,CCU → BOM → BLR
+IndiGo,6/06/2019,Delhi,Cochin,07:30,21:00,13h 30m,1 stop,No info,DEL → BOM → COK
+Air Asia,09/03/2019,Banglore,New Delhi,05:50,08:40,2h 50m,non-stop,No info,BLR → DEL
+Jet Airways,15/05/2019,Kolkata,Banglore,17:00,10:55 16 May,17h 55m,1 stop,No info,CCU → DEL → BLR
+IndiGo,27/04/2019,Delhi,Cochin,05:05,16:10,11h 5m,1 stop,No info,DEL → HYD → COK
+Jet Airways,1/05/2019,Kolkata,Banglore,09:35,14:25 02 May,28h 50m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,01/03/2019,Banglore,New Delhi,19:55,22:35,2h 40m,non-stop,No info,BLR → DEL
+Vistara,6/03/2019,Mumbai,Hyderabad,11:55,09:25 07 Mar,21h 30m,1 stop,No info,BOM → DEL → HYD
+Jet Airways,27/05/2019,Banglore,Delhi,07:10,10:10,3h,non-stop,In-flight meal not included,BLR → DEL
+Jet Airways,27/05/2019,Mumbai,Hyderabad,10:20,11:50,1h 30m,non-stop,No info,BOM → HYD
+SpiceJet,21/05/2019,Banglore,Delhi,21:10,00:05 22 May,2h 55m,non-stop,No info,BLR → DEL
+Jet Airways,18/05/2019,Kolkata,Banglore,14:05,23:35,9h 30m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Air India,6/06/2019,Kolkata,Banglore,14:30,23:15,8h 45m,2 stops,No info,CCU → VNS → DEL → BLR
+Jet Airways,15/05/2019,Kolkata,Banglore,09:35,18:00,8h 25m,1 stop,No info,CCU → DEL → BLR
+Multiple carriers,9/06/2019,Delhi,Cochin,09:45,16:10,6h 25m,1 stop,No info,DEL → HYD → COK
+Air India,21/04/2019,Kolkata,Banglore,14:15,16:45,2h 30m,non-stop,No info,CCU → BLR
+IndiGo,27/04/2019,Delhi,Cochin,21:50,03:35 28 Apr,5h 45m,1 stop,No info,DEL → LKO → COK
+Air India,1/04/2019,Kolkata,Banglore,20:45,23:20,2h 35m,non-stop,No info,CCU → BLR
+Jet Airways,1/05/2019,Mumbai,Hyderabad,07:05,08:30,1h 25m,non-stop,In-flight meal not included,BOM → HYD
+IndiGo,24/06/2019,Banglore,Delhi,23:30,02:20 25 Jun,2h 50m,non-stop,No info,BLR → DEL
+Multiple carriers,6/03/2019,Delhi,Cochin,13:05,21:20,8h 15m,2 stops,No info,DEL → HYD → MAA → COK
+Air India,18/04/2019,Banglore,Delhi,13:20,16:10,2h 50m,non-stop,No info,BLR → DEL
+IndiGo,15/05/2019,Delhi,Cochin,14:25,17:40,3h 15m,non-stop,No info,DEL → COK
+SpiceJet,6/04/2019,Banglore,Delhi,21:10,00:05 07 Apr,2h 55m,non-stop,No check-in baggage included,BLR → DEL
+Multiple carriers,9/05/2019,Delhi,Cochin,11:40,01:30 10 May,13h 50m,1 stop,No info,DEL → BOM → COK
+Vistara,6/06/2019,Kolkata,Banglore,07:10,23:25,16h 15m,1 stop,No info,CCU → DEL → BLR
+Jet Airways,9/05/2019,Kolkata,Banglore,17:00,14:25 10 May,21h 25m,1 stop,In-flight meal not included,CCU → DEL → BLR
+Jet Airways,12/05/2019,Kolkata,Banglore,16:30,20:45 13 May,28h 15m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Jet Airways,15/06/2019,Delhi,Cochin,09:40,19:00,9h 20m,2 stops,No info,DEL → JAI → BOM → COK
+Multiple carriers,1/06/2019,Delhi,Cochin,15:05,01:30 02 Jun,10h 25m,2 stops,No info,DEL → IDR → BOM → COK
+IndiGo,15/03/2019,Banglore,New Delhi,07:30,12:20,4h 50m,1 stop,No info,BLR → HYD → DEL
+Jet Airways,6/06/2019,Banglore,Delhi,18:55,22:00,3h 5m,non-stop,In-flight meal not included,BLR → DEL
+Air India,3/06/2019,Delhi,Cochin,10:55,07:40 04 Jun,20h 45m,2 stops,No info,DEL → GOI → BOM → COK
+Air Asia,6/06/2019,Delhi,Cochin,07:55,13:25,5h 30m,1 stop,No info,DEL → BLR → COK
+Vistara,09/03/2019,Banglore,New Delhi,07:00,09:40,2h 40m,non-stop,No info,BLR → DEL
+Air India,6/03/2019,Delhi,Cochin,21:30,19:15 07 Mar,21h 45m,2 stops,No info,DEL → HYD → BOM → COK
+Multiple carriers,15/06/2019,Delhi,Cochin,07:05,19:15,12h 10m,1 stop,No info,DEL → BOM → COK
+SpiceJet,21/03/2019,Kolkata,Banglore,06:55,09:35,2h 40m,non-stop,No check-in baggage included,CCU → BLR
+Air India,24/03/2019,Banglore,New Delhi,17:00,19:45,2h 45m,non-stop,No info,BLR → DEL
+Air Asia,24/04/2019,Banglore,Delhi,04:55,07:45,2h 50m,non-stop,No info,BLR → DEL
+Jet Airways,21/03/2019,Banglore,New Delhi,05:50,12:20,6h 30m,1 stop,In-flight meal not included,BLR → BDQ → DEL
+Air India,27/06/2019,Delhi,Cochin,09:00,19:15,10h 15m,1 stop,No info,DEL → BOM → COK
+GoAir,24/05/2019,Banglore,Delhi,11:40,14:30,2h 50m,non-stop,No info,BLR → DEL
+Jet Airways,21/05/2019,Delhi,Cochin,07:05,04:25 22 May,21h 20m,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,24/06/2019,Delhi,Cochin,09:40,04:25 25 Jun,18h 45m,2 stops,In-flight meal not included,DEL → JAI → BOM → COK
+Multiple carriers,15/05/2019,Delhi,Cochin,11:40,19:00,7h 20m,1 stop,No info,DEL → BOM → COK
+Jet Airways,06/03/2019,Banglore,New Delhi,11:40,10:25 07 Mar,22h 45m,1 stop,No info,BLR → BOM → DEL
+IndiGo,27/03/2019,Delhi,Cochin,16:10,22:20,6h 10m,1 stop,No info,DEL → HYD → COK
+Air India,9/05/2019,Delhi,Cochin,06:05,09:25 10 May,27h 20m,1 stop,No info,DEL → MAA → COK
+IndiGo,9/05/2019,Delhi,Cochin,11:25,21:00,9h 35m,1 stop,No info,DEL → BOM → COK
+IndiGo,1/04/2019,Kolkata,Banglore,17:35,22:15,4h 40m,1 stop,No info,CCU → MAA → BLR
+Jet Airways,01/03/2019,Banglore,New Delhi,11:40,11:25 02 Mar,23h 45m,1 stop,No info,BLR → BOM → DEL
+Jet Airways,3/04/2019,Banglore,Delhi,17:45,20:45,3h,non-stop,No info,BLR → DEL
+IndiGo,3/05/2019,Kolkata,Banglore,21:25,00:05 04 May,2h 40m,non-stop,No info,CCU → BLR
+Vistara,6/06/2019,Kolkata,Banglore,07:10,20:20,13h 10m,1 stop,No info,CCU → DEL → BLR
+Air India,1/04/2019,Kolkata,Banglore,09:50,23:15,13h 25m,2 stops,No info,CCU → GAU → DEL → BLR
+GoAir,9/06/2019,Delhi,Cochin,07:30,13:35,6h 5m,1 stop,No info,DEL → HYD → COK
+Multiple carriers,6/06/2019,Delhi,Cochin,10:20,19:15,8h 55m,1 stop,No info,DEL → BOM → COK
+Jet Airways,12/06/2019,Kolkata,Banglore,06:30,04:40 13 Jun,22h 10m,1 stop,In-flight meal not included,CCU → BOM → BLR
+IndiGo,24/03/2019,Banglore,New Delhi,22:20,01:10 28 Mar,2h 50m,non-stop,No info,BLR → DEL
+Air India,18/03/2019,Banglore,New Delhi,08:50,10:35 16 Mar,25h 45m,2 stops,No info,BLR → BOM → NAG → DEL
+Vistara,1/05/2019,Banglore,Delhi,11:30,14:20,2h 50m,non-stop,No info,BLR → DEL
+IndiGo,24/06/2019,Kolkata,Banglore,17:15,19:50,2h 35m,non-stop,No info,CCU → BLR
+Jet Airways,15/06/2019,Delhi,Cochin,17:30,04:25 16 Jun,10h 55m,1 stop,In-flight meal not included,DEL → BOM → COK
+Jet Airways,9/04/2019,Delhi,Cochin,20:55,12:35 10 Apr,15h 40m,1 stop,No info,DEL → BOM → COK
+IndiGo,6/03/2019,Delhi,Cochin,14:30,17:35,3h 5m,non-stop,No info,DEL → COK
+Multiple carriers,27/05/2019,Delhi,Cochin,08:00,21:00,13h,1 stop,In-flight meal not included,DEL → BOM → COK
+Air India,03/03/2019,Banglore,New Delhi,12:00,10:35 07 Mar,22h 35m,3 stops,No info,BLR → HBX → BOM → NAG → DEL
+SpiceJet,15/04/2019,Kolkata,Banglore,17:10,19:40,2h 30m,non-stop,No info,CCU → BLR
+IndiGo,24/04/2019,Delhi,Cochin,16:00,21:00,5h,1 stop,No info,DEL → BOM → COK
+Jet Airways,6/04/2019,Banglore,Delhi,11:10,14:05,2h 55m,non-stop,No info,BLR → DEL
+Air India,21/05/2019,Delhi,Cochin,10:00,19:15,9h 15m,1 stop,No info,DEL → BOM → COK
+Air India,6/03/2019,Mumbai,Hyderabad,06:00,15:15 07 Mar,33h 15m,2 stops,No info,BOM → BHO → DEL → HYD
+IndiGo,12/05/2019,Chennai,Kolkata,07:55,10:15,2h 20m,non-stop,No info,MAA → CCU
+Multiple carriers,6/06/2019,Delhi,Cochin,11:30,01:30 07 Jun,14h,1 stop,No info,DEL → BOM → COK
+Multiple carriers,27/03/2019,Delhi,Cochin,15:05,01:35 28 Mar,10h 30m,1 stop,No info,DEL → BOM → COK
+SpiceJet,27/03/2019,Kolkata,Banglore,09:00,11:30,2h 30m,non-stop,No info,CCU → BLR
+SpiceJet,3/06/2019,Kolkata,Banglore,09:00,11:25,2h 25m,non-stop,No info,CCU → BLR
+Air Asia,15/04/2019,Kolkata,Banglore,10:20,12:55,2h 35m,non-stop,No info,CCU → BLR
+Jet Airways,24/05/2019,Kolkata,Banglore,10:20,17:35,7h 15m,1 stop,No info,CCU → GAU → BLR
+Air Asia,1/05/2019,Kolkata,Banglore,06:50,10:30,3h 40m,1 stop,No info,CCU → BBI → BLR
+Air India,21/03/2019,Mumbai,Hyderabad,13:55,15:25,1h 30m,non-stop,No info,BOM → HYD
+SpiceJet,15/04/2019,Delhi,Cochin,06:05,11:20,5h 15m,1 stop,No info,DEL → MAA → COK
+IndiGo,9/05/2019,Chennai,Kolkata,19:35,21:55,2h 20m,non-stop,No info,MAA → CCU
+Jet Airways,27/06/2019,Delhi,Cochin,23:05,12:35 28 Jun,13h 30m,2 stops,In-flight meal not included,DEL → AMD → BOM → COK
+Jet Airways,1/06/2019,Delhi,Cochin,09:00,19:00,10h,1 stop,No info,DEL → BOM → COK
+Air India,9/05/2019,Delhi,Cochin,18:45,19:15 10 May,24h 30m,2 stops,No info,DEL → JAI → BOM → COK
+SpiceJet,24/06/2019,Banglore,Delhi,05:55,08:35,2h 40m,non-stop,No info,BLR → DEL
+Multiple carriers,27/03/2019,Delhi,Cochin,15:15,01:35 28 Mar,10h 20m,1 stop,No info,DEL → BOM → COK
+Air India,9/05/2019,Delhi,Cochin,05:00,19:15 10 May,38h 15m,2 stops,No info,DEL → AMD → BOM → COK
+SpiceJet,9/05/2019,Banglore,Delhi,21:10,00:05 10 May,2h 55m,non-stop,No info,BLR → DEL
+IndiGo,12/05/2019,Banglore,Delhi,10:10,13:00,2h 50m,non-stop,No info,BLR → DEL
+Jet Airways,01/03/2019,Banglore,New Delhi,05:45,16:10,10h 25m,1 stop,No info,BLR → BOM → DEL
+Jet Airways,1/04/2019,Kolkata,Banglore,18:55,09:20 02 Apr,14h 25m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Vistara,21/05/2019,Kolkata,Banglore,17:00,10:45 22 May,17h 45m,1 stop,No info,CCU → DEL → BLR
+Air Asia,12/05/2019,Kolkata,Banglore,22:50,01:20 13 May,2h 30m,non-stop,No info,CCU → BLR
+IndiGo,6/05/2019,Kolkata,Banglore,06:20,10:20,4h,1 stop,No info,CCU → MAA → BLR
+SpiceJet,3/03/2019,Chennai,Kolkata,08:20,10:35,2h 15m,non-stop,No info,MAA → CCU
+Air Asia,6/03/2019,Delhi,Cochin,16:45,07:10 07 Mar,14h 25m,1 stop,No info,DEL → BLR → COK
+Vistara,1/05/2019,Kolkata,Banglore,07:10,18:50,11h 40m,1 stop,No info,CCU → DEL → BLR
+Air India,3/06/2019,Delhi,Cochin,12:55,19:15 04 Jun,30h 20m,2 stops,No info,DEL → JDH → BOM → COK
+IndiGo,1/04/2019,Banglore,Delhi,04:00,06:50,2h 50m,non-stop,No info,BLR → DEL
+Jet Airways,1/05/2019,Kolkata,Banglore,14:05,04:40 02 May,14h 35m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Jet Airways,15/06/2019,Banglore,Delhi,15:15,18:10,2h 55m,non-stop,In-flight meal not included,BLR → DEL
+Jet Airways,12/03/2019,Banglore,New Delhi,18:55,20:20 13 Mar,25h 25m,1 stop,In-flight meal not included,BLR → BOM → DEL
+Air India,12/03/2019,Banglore,New Delhi,06:45,09:25 13 Mar,26h 40m,2 stops,No info,BLR → BOM → BHO → DEL
+Jet Airways,21/03/2019,Delhi,Cochin,18:25,04:25 22 Mar,10h,2 stops,In-flight meal not included,DEL → BDQ → BOM → COK
+Multiple carriers,3/03/2019,Delhi,Cochin,07:05,13:20,6h 15m,1 stop,No info,DEL → BOM → COK
+Air India,12/05/2019,Kolkata,Banglore,16:45,08:55 13 May,16h 10m,2 stops,No info,CCU → GAU → DEL → BLR
+Air India,21/05/2019,Delhi,Cochin,20:40,09:25 22 May,12h 45m,1 stop,No info,DEL → MAA → COK
+Jet Airways,06/03/2019,Banglore,New Delhi,08:55,09:00 07 Mar,24h 5m,1 stop,In-flight meal not included,BLR → BOM → DEL
+Multiple carriers,15/05/2019,Delhi,Cochin,06:40,19:00,12h 20m,1 stop,No info,DEL → BOM → COK
+IndiGo,24/03/2019,Chennai,Kolkata,13:20,15:35,2h 15m,non-stop,No info,MAA → CCU
+Jet Airways,15/05/2019,Banglore,Delhi,15:15,18:10,2h 55m,non-stop,No info,BLR → DEL
+Jet Airways,3/03/2019,Delhi,Cochin,16:00,04:25 04 Mar,12h 25m,1 stop,No info,DEL → BOM → COK
+Air India,9/04/2019,Delhi,Cochin,12:55,19:15 10 Apr,30h 20m,2 stops,No info,DEL → JDH → BOM → COK
+Air India,6/05/2019,Delhi,Cochin,22:00,19:15 07 May,21h 15m,2 stops,No info,DEL → GOI → BOM → COK
+Air India,6/03/2019,Delhi,Cochin,10:00,19:15,9h 15m,1 stop,No info,DEL → BOM → COK
+Multiple carriers,21/05/2019,Delhi,Cochin,07:00,21:00,14h,1 stop,No info,DEL → BOM → COK
+Jet Airways,21/03/2019,Banglore,New Delhi,14:05,21:20,7h 15m,1 stop,In-flight meal not included,BLR → BOM → DEL
+Air India,1/04/2019,Kolkata,Banglore,05:50,23:15,17h 25m,2 stops,No info,CCU → IXR → DEL → BLR
+Multiple carriers,21/05/2019,Delhi,Cochin,10:20,21:00,10h 40m,1 stop,No info,DEL → BOM → COK
+Jet Airways,1/04/2019,Kolkata,Banglore,08:25,16:20,7h 55m,1 stop,No info,CCU → BOM → BLR
+Multiple carriers,3/03/2019,Delhi,Cochin,17:50,01:35 04 Mar,7h 45m,2 stops,No info,DEL → IXU → BOM → COK
+Jet Airways,15/06/2019,Delhi,Cochin,05:30,19:00,13h 30m,2 stops,No info,DEL → IDR → BOM → COK
+Jet Airways,15/05/2019,Mumbai,Hyderabad,19:35,21:05,1h 30m,non-stop,In-flight meal not included,BOM → HYD
+Jet Airways,15/05/2019,Kolkata,Banglore,08:25,19:50,11h 25m,1 stop,No info,CCU → BOM → BLR
+Jet Airways,9/06/2019,Delhi,Cochin,19:45,19:00 10 Jun,23h 15m,1 stop,No info,DEL → BOM → COK
+IndiGo,9/06/2019,Delhi,Cochin,11:25,21:00,9h 35m,1 stop,No info,DEL → BOM → COK
+Jet Airways,24/05/2019,Kolkata,Banglore,16:30,04:40 25 May,12h 10m,1 stop,No info,CCU → BOM → BLR
+Jet Airways,6/06/2019,Kolkata,Banglore,16:30,23:35,7h 5m,1 stop,In-flight meal not included,CCU → BOM → BLR
+Air India,12/03/2019,Mumbai,Hyderabad,21:00,19:25 13 Mar,22h 25m,1 stop,No info,BOM → DEL → HYD
+Air India,6/03/2019,Delhi,Cochin,05:10,08:00,2h 50m,non-stop,No info,DEL → COK
+Multiple carriers,27/05/2019,Delhi,Cochin,07:00,21:00,14h,1 stop,No info,DEL → BOM → COK
+IndiGo,6/03/2019,Delhi,Cochin,18:35,01:35 07 Mar,7h,1 stop,No info,DEL → BOM → COK
+Jet Airways,06/03/2019,Banglore,New Delhi,08:55,07:40 07 Mar,22h 45m,1 stop,No info,BLR → BOM → DEL
+Jet Airways,15/03/2019,Banglore,New Delhi,08:00,08:15 16 Mar,24h 15m,1 stop,In-flight meal not included,BLR → BOM → DEL
+Air India,6/04/2019,Banglore,Delhi,17:00,19:45,2h 45m,non-stop,No info,BLR → DEL
+Jet Airways,1/05/2019,Kolkata,Banglore,18:55,08:15 02 May,13h 20m,1 stop,In-flight meal not included,CCU → BOM → BLR
+IndiGo,27/06/2019,Delhi,Cochin,09:15,01:30 28 Jun,16h 15m,1 stop,No info,DEL → BOM → COK
+Multiple carriers,9/04/2019,Delhi,Cochin,17:00,01:30 10 Apr,8h 30m,1 stop,No info,DEL → BOM → COK
+Jet Airways,24/05/2019,Banglore,Delhi,06:00,08:45,2h 45m,non-stop,No info,BLR → DEL
+Multiple carriers,3/03/2019,Delhi,Cochin,07:30,18:50,11h 20m,1 stop,No info,DEL → BOM → COK
+Jet Airways,21/05/2019,Kolkata,Banglore,06:30,18:15,11h 45m,1 stop,No info,CCU → BOM → BLR
+Air India,15/03/2019,Banglore,New Delhi,06:45,15:15,8h 30m,1 stop,No info,BLR → BOM → DEL
+Air India,9/06/2019,Banglore,Delhi,06:10,08:55,2h 45m,non-stop,No info,BLR → DEL
+Air India,12/06/2019,Banglore,Delhi,06:10,08:55,2h 45m,non-stop,No info,BLR → DEL
+IndiGo,6/03/2019,Delhi,Cochin,08:35,22:20,13h 45m,1 stop,No info,DEL → HYD → COK
+Air India,9/06/2019,Kolkata,Banglore,10:00,20:25,10h 25m,1 stop,No info,CCU → DEL → BLR
+Air India,6/05/2019,Kolkata,Banglore,20:30,20:25 07 May,23h 55m,1 stop,No info,CCU → DEL → BLR
+IndiGo,24/05/2019,Chennai,Kolkata,13:15,15:35,2h 20m,non-stop,No info,MAA → CCU
+GoAir,1/05/2019,Delhi,Cochin,07:25,13:35,6h 10m,1 stop,No info,DEL → AMD → COK
+IndiGo,15/05/2019,Banglore,Delhi,22:10,01:00 16 May,2h 50m,non-stop,No info,BLR → DEL
+IndiGo,1/06/2019,Chennai,Kolkata,13:15,15:35,2h 20m,non-stop,No info,MAA → CCU

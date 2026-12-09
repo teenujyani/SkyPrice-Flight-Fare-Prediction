@@ -1,0 +1,221 @@
+{
+  "model_name": "Extra Trees (default, log-target)",
+  "model_family": "Extra Trees",
+  "tuned": false,
+  "log_target": true,
+  "hyperparameters": {},
+  "trained_at_utc": "2026-12-06T08:28:16+00:00",
+  "versions": {
+    "python": "3.14.4",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "random_state": 42,
+  "cleaning_log": {
+    "rows_in": 10683,
+    "dropped_missing_or_non_positive_price": 0,
+    "dropped_exact_duplicates": 220,
+    "dropped_inconsistent_duration": 3,
+    "dropped_implausibly_short_duration": 1,
+    "rows_with_missing_total_stops_kept": 1,
+    "rows_out": 10459
+  },
+  "test_metrics": {
+    "MAE": 617.8591899726264,
+    "RMSE": 1391.84147483975,
+    "R2": 0.8988644506338248,
+    "MAPE_%": 6.896392305316924,
+    "MedianAE": 206.28238276391403
+  },
+  "cv_metrics": {
+    "cv_mae": 650.0257464017169,
+    "cv_rmse": 1533.6328871882674,
+    "cv_r2": 0.8921757924965747
+  },
+  "ui": {
+    "airlines": {
+      "Jet Airways": 3706,
+      "IndiGo": 2043,
+      "Air India": 1691,
+      "Multiple carriers": 1209,
+      "SpiceJet": 815,
+      "Vistara": 481,
+      "Air Asia": 319,
+      "GoAir": 194
+    },
+    "cabins_by_airline": {
+      "Jet Airways": {
+        "Economy": 3699,
+        "Business": 7
+      },
+      "IndiGo": {
+        "Economy": 2043
+      },
+      "Air India": {
+        "Economy": 1691
+      },
+      "Multiple carriers": {
+        "Economy": 1196,
+        "Premium economy": 13
+      },
+      "SpiceJet": {
+        "Economy": 815
+      },
+      "Vistara": {
+        "Economy": 478,
+        "Premium economy": 3
+      },
+      "Air Asia": {
+        "Economy": 319
+      },
+      "GoAir": {
+        "Economy": 194
+      }
+    },
+    "routes": {
+      "Banglore": {
+        "Delhi": {
+          "n": 1265,
+          "stops": {
+            "0": 1265
+          },
+          "median_duration_by_stops": {
+            "0": 170
+          }
+        },
+        "New Delhi": {
+          "n": 914,
+          "stops": {
+            "1": 562,
+            "0": 271,
+            "2": 73,
+            "3": 7
+          },
+          "median_duration_by_stops": {
+            "1": 745,
+            "0": 170,
+            "2": 1525,
+            "3": 1480
+          }
+        }
+      },
+      "Chennai": {
+        "Kolkata": {
+          "n": 381,
+          "stops": {
+            "0": 381
+          },
+          "median_duration_by_stops": {
+            "0": 140
+          }
+        }
+      },
+      "Delhi": {
+        "Cochin": {
+          "n": 4346,
+          "stops": {
+            "1": 3185,
+            "2": 924,
+            "0": 213,
+            "3": 23
+          },
+          "median_duration_by_stops": {
+            "1": 630,
+            "2": 1275,
+            "0": 190,
+            "3": 1585
+          }
+        }
+      },
+      "Kolkata": {
+        "Banglore": {
+          "n": 2860,
+          "stops": {
+            "1": 1834,
+            "0": 724,
+            "2": 291,
+            "3": 11
+          },
+          "median_duration_by_stops": {
+            "1": 800,
+            "0": 155,
+            "2": 1185,
+            "3": 1470
+          }
+        }
+      },
+      "Mumbai": {
+        "Hyderabad": {
+          "n": 693,
+          "stops": {
+            "0": 621,
+            "1": 44,
+            "2": 26
+          },
+          "median_duration_by_stops": {
+            "0": 90,
+            "1": 865,
+            "2": 1320
+          }
+        }
+      }
+    },
+    "additional_info_options": [
+      "No info",
+      "In-flight meal not included",
+      "No check-in baggage included",
+      "Other notes"
+    ],
+    "date_window": {
+      "min": "2019-03-01",
+      "max": "2019-06-27"
+    },
+    "known_dates": [
+      "2019-03-01",
+      "2019-03-03",
+      "2019-03-06",
+      "2019-03-09",
+      "2019-03-12",
+      "2019-03-15",
+      "2019-03-18",
+      "2019-03-21",
+      "2019-03-24",
+      "2019-03-27",
+      "2019-04-01",
+      "2019-04-03",
+      "2019-04-06",
+      "2019-04-09",
+      "2019-04-12",
+      "2019-04-15",
+      "2019-04-18",
+      "2019-04-21",
+      "2019-04-24",
+      "2019-04-27",
+      "2019-05-01",
+      "2019-05-03",
+      "2019-05-06",
+      "2019-05-09",
+      "2019-05-12",
+      "2019-05-15",
+      "2019-05-18",
+      "2019-05-21",
+      "2019-05-24",
+      "2019-05-27",
+      "2019-06-01",
+      "2019-06-03",
+      "2019-06-06",
+      "2019-06-09",
+      "2019-06-12",
+      "2019-06-15",
+      "2019-06-18",
+      "2019-06-21",
+      "2019-06-24",
+      "2019-06-27"
+    ],
+    "duration_range_minutes": [
+      75,
+      2860
+    ]
+  }
+}
