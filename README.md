@@ -1,6 +1,24 @@
 # ✈️ SkyPrice — Smarter Flight Fare Estimation
 
-An end-to-end machine learning project that estimates Indian domestic flight fares (INR) using historical flight data.
+**An end-to-end machine learning project that estimates Indian domestic flight fares (INR) using historical flight data.**
+
+<p align="center">
+  <a href="https://skyprice-flight-fare-prediction.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Try_SkyPrice-brightgreen?style=for-the-badge" alt="Live Demo">
+  </a>
+  <a href="https://github.com/teenujyani/SkyPrice-Flight-Fare-Prediction">
+    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.14-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Scikit--learn-1.9.1-orange?logo=scikitlearn" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Streamlit-Deployed-red?logo=streamlit" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Tests-44%20Passed-success" alt="Tests">
+</p>
+
+### 🌐 [Try SkyPrice Live](https://skyprice-flight-fare-prediction.streamlit.app/)
 
 SkyPrice implements a complete machine learning workflow:
 
@@ -388,6 +406,14 @@ These effects are approximate because features interact and some modified combin
 
 SkyPrice includes an interactive Streamlit application with four pages.
 
+### 🚀 Live Demo
+
+**[Open SkyPrice — Flight Fare Prediction](https://skyprice-flight-fare-prediction.streamlit.app/)**
+
+The application is deployed using **Streamlit Community Cloud** and is publicly accessible.
+
+Visitors can explore the application and try flight fare predictions without installing the project locally.
+
 ### Predict Fare
 
 Allows users to enter flight information and receive a historical fare estimate.
@@ -413,6 +439,18 @@ Explains the project, methodology, intended use and limitations.
 - Warnings for combinations with limited historical support.
 - Saved model loaded at application startup.
 - No model retraining when users open the application.
+
+### Deployment Details
+
+| Property | Value |
+|---|---|
+| Hosting | Streamlit Community Cloud |
+| Repository | [SkyPrice on GitHub](https://github.com/teenujyani/SkyPrice-Flight-Fare-Prediction) |
+| Branch | `main` |
+| Application entrypoint | `app/app.py` |
+| Dependencies | `requirements.txt` |
+
+The deployed application uses the pretrained model included in the repository.
 
 ---
 
@@ -508,6 +546,8 @@ streamlit run app/app.py
 pytest -q
 ```
 
+The current test suite contains **44 automated tests**, all passing in the local development environment.
+
 ### Batch Prediction
 
 To generate predictions for a Kaggle-style test file:
@@ -563,4 +603,14 @@ For reproducibility, use the specified dependency versions. If the Scikit-learn 
 
 ---
 
-**SkyPrice — Learning patterns from historical flight fares through machine learning.**
+<p align="center">
+  <b>✈️ SkyPrice — Learning patterns from historical flight fares through machine learning.</b>
+  <br><br>
+  <a href="https://skyprice-flight-fare-prediction.streamlit.app/">
+    <b>🚀 Try the Live Demo</b>
+  </a>
+  <br><br>
+  <a href="https://github.com/teenujyani/SkyPrice-Flight-Fare-Prediction">
+    <b>View Source Code on GitHub</b>
+  </a>
+</p>
